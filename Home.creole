@@ -4,20 +4,7 @@ organized by Nivaldo de Góes Grulha Júnior, Mattias Zach and Timo Essig!
 
 We use this page to organize the seminar. You can find the dates and topics of the talks here. Feel free to sign in if you want to give one of the talks. 
 
-A very simplistic overview 
-
-```mermaid
-flowchart LR
-A[Hard] -->|Text| B(Round)
-B --> C{Decision}
-C -->|One| D[Result 1]
-C -->|Two| E[Result 2]
-```
-
-
-
 ----
-
 
 Overview of the talks:
 
