@@ -1,0 +1,23 @@
+Welcome to the wiki of the 
+**seminar on characteristic classes on manifolds and singular spaces** 
+organized by Nivaldo de Góes Grulha Júnior, Mattias Zach and Timo Essig!
+
+We use this page to organize the seminar. You can find the dates and topics of the talks here. Feel free to sign in if you want to give one of the talks. 
+
+You can always contact the organizers via mail if you have questions or remarks.
+
+
+
+----
+
+
+Overview of the talks:
+
+| Date | Topic | Speaker |
+| 03/29/2022 | Introduction | M. Zach, T. Essig, N. de Goes Gruhla Jun. |
+| 04/05/2022  | CCs on manifolds via obstruction theory 1 | Edmundo Martins |
+| 04/12/2022  | CCs on manifolds via obstruction theory 2 | Edmundo Martins |
+| 04/19/2022  | CCs on manifolds via differential forms   | Ivan |
+| 04/26/2022  | to be determined  | open |
+| 04/26/2022  | to be determined  | open |
+| 04/26/2022  | to be determined  | open |
