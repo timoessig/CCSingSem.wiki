@@ -6,7 +6,7 @@ We use this page to organize the seminar. You can find the dates and topics of t
 
 Link for the online meetings: 
 
-[[https://uni-kiel.zoom.us/j/69103354611?pwd=TUlmeGZQNlVPSG5YcEtDdndDU1kydz09|Zoom link]]
+[[Zoom link|https://uni-kiel.zoom.us/j/69103354611?pwd=TUlmeGZQNlVPSG5YcEtDdndDU1kydz09]]
 
 Meeting ID: 691 0335 4611 Passcode: 539478
 
