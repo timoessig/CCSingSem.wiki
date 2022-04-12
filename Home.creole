@@ -19,10 +19,10 @@ Overview of the talks:
 | Date | Topic | Speaker |
 | 03/29/2022 | Introduction | M. Zach, T. Essig, N. de Goes Gruhla Jun. |
 | 04/05/2022  | CCs on manifolds via obstruction theory 1 | Edmundo Martins |
-| 04/12/2022  | CCs on manifolds via obstruction theory 2 | Edmundo Martins |
-| 04/19/2022  | CCs on manifolds via differential forms   | Ivan |
-| 04/26/2022  | A functorial approach to CCs on manifolds and Riemann Roch  | Matthias Zach |
-| 05/03/2022  | to be determined  | open |
+| 04/12/2022  | no seminar | -- |
+| 04/19/2022  | CCs on manifolds via obstruction theory 2 | Edmundo Martins |
+| 04/26/2022  | CCs on manifolds via differential forms   | Ivan |
+| 05/03/2022  | A functorial approach to CCs on manifolds and Riemann Roch  | Matthias Zach |
 | 05/10/2022  | to be determined  | open |
 | 05/17/2022  | to be determined  | open |
 | 05/24/2022  | to be determined  | open |
