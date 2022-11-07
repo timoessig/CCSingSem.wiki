@@ -1,14 +1,14 @@
 Welcome to the wiki of the 
-**seminar on characteristic classes on manifolds and singular spaces** 
-organized by Nivaldo de Góes Grulha Júnior, Mattias Zach and Timo Essig!
+**seminar on characteristic classes on singular spaces** 
+organized by Mattias Zach and Timo Essig!
 
-We use this page to organize the seminar. You can find the dates and topics of the talks here. Feel free to sign in if you want to give one of the talks. 
+We use this page to organize the seminar. You can find the dates and topics of the talks here. Feel free to sign in if you want to give one of the talks. The PDF notes can be found in the apropriate folder under the "<> Code" Tag.
 
 Link for the online meetings: 
 
 [[Zoom link|https://uni-kiel.zoom.us/j/69103354611?pwd=TUlmeGZQNlVPSG5YcEtDdndDU1kydz09]]
 
-Meeting ID: 691 0335 4611 Passcode: 539478
+Meeting ID: Meeting ID: 678 5844 3356, Passcode: 674242
 
 [[Link to Zoom Recordings|https://drive.google.com/drive/folders/1KTOpBHQvxw7nLKZ8rJj4vbbcXTsRpgb5?usp=sharing]]
 
@@ -17,22 +17,18 @@ Meeting ID: 691 0335 4611 Passcode: 539478
 Overview of the talks:
 
 | Date | Topic | Speaker |
-| 03/29/2022 | Introduction | M. Zach, T. Essig, N. de Goes Gruhla Jun. |
-| 04/05/2022  | CCs on manifolds via obstruction theory 1 | Edmundo Martins |
-| 04/12/2022  | no seminar | -- |
-| 04/19/2022  | CCs on manifolds via obstruction theory 2 | Edmundo Martins |
-| 04/26/2022  | CCs on manifolds via differential forms   | Ivan |
-| 05/03/2022  | A functorial approach to CCs on manifolds and Riemann Roch  | Matthias Zach |
-| 05/10/2022  | to be determined  | open |
-| 05/17/2022  | to be determined  | open |
-| 05/24/2022  | to be determined  | open |
-| 05/31/2022  | to be determined  | open |
-| 06/07/2022  | to be determined  | open |
-| 06/14/2022  | to be determined  | open |
-| 06/21/2022  | to be determined  | open |
-| 06/28/2022  | to be determined  | open |
-| 07/05/2022  | to be determined  | open |
-| 07/12/2022  | to be determined  | open |
+| 11/07/2022 | Introduction | M. Zach, T. Essig |
+| 11/14/2022  | no seminar | -- |
+| 11/21/2022  | MacPherson 1: Constructible Functions, Mather Class, Local Euler Obstruction | T. Essig |
+| 11/28/2022  | MacPherson 2: The Graph Construction | Guillermo Penaforte (?) |
+| 04/26/2022  | to be determined   | open |
+| 12/05/2022  | to be determined  | open |
+| 12/12/2022  | to be determined  | open |
+| 12/19/2022  | to be determined  | open |
+| 01/09/2023  | to be determined  | open |
+| 01/16/2023  | to be determined  | open |
+| 01/23/2023  | to be determined  | open |
+| 01/30/2023  | to be determined  | open |
 
 
 ----
