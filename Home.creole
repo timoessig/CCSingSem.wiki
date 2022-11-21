@@ -11,6 +11,7 @@ Link for the online meetings:
 Meeting ID: Meeting ID: 678 5844 3356, Passcode: 674242
 
 [[Link to Zoom Recordings from Winter 22/23 |https://cloud.rz.uni-kiel.de/index.php/s/YyPymMp9d9dByZf]]
+
 [[Link to Zoom Recordings from Summer 2022 |https://drive.google.com/drive/folders/1KTOpBHQvxw7nLKZ8rJj4vbbcXTsRpgb5?usp=sharing]]
 
 ----
@@ -20,9 +21,9 @@ Overview of the talks:
 | Date | Topic | Speaker |
 | 11/07/2022 | Introduction | M. Zach, T. Essig |
 | 11/14/2022  | no seminar | -- |
-| 11/21/2022  | MacPherson 1: Constructible Functions, Mather Class, Local Euler Obstruction | T. Essig |
-| 11/28/2022  | MacPherson 2: The Graph Construction | Guillermo Penaforte (?) |
-| 04/26/2022  | to be determined   | open |
+| 11/21/2022  | MacPherson 1: Constructible Functions, Mather Class | T. Essig |
+| 11/28/2022  | MacPherson 2:  Local Euler Obstruction | T. Essig |
+| 04/26/2022  | MacPherson 3: The Graph Construction | Guillermo Penaforte |
 | 12/05/2022  | to be determined  | open |
 | 12/12/2022  | to be determined  | open |
 | 12/19/2022  | to be determined  | open |
